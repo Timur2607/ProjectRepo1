@@ -35,7 +35,7 @@ source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 flask --app src/onlineshop/app.py run
 ```
-Откройте http://127.0.0.1:5000
+
 
 ## Команды Git (пример)
 ```bash
